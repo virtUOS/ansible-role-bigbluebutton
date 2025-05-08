@@ -10,8 +10,3 @@ IOSchedulingPriority=
 CPUSchedulingPolicy=
 CPUSchedulingPriority=
 {% endif %}
-
-[Install]
-{% if bbb_dialin_enable %}
-WantedBy=multi-user.target bigbluebutton.target
-{% endif %}
