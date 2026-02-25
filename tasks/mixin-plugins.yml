@@ -1,0 +1,16 @@
+---
+- name: Ensure plugin destination directory exists
+  ansible.builtin.file:
+    path: /var/www/bigbluebutton-default/assets/plugins/
+    state: directory
+    owner: root
+    group: root
+    mode: '0755'
+
+- name: Copy plugin directories
+  ansible.builtin.copy:
+    src: plugins/
+    dest: /var/www/bigbluebutton-default/assets/plugins/
+    owner: root
+    group: root
+    mode: '0755'

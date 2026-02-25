@@ -28,6 +28,7 @@
 - import_tasks: mixin-styles.yml
 - import_tasks: mixin-fonts.yml
 - import_tasks: mixin-clamav.yml
+- import_tasks: mixin-livekit.yml
 
 # Configuration phase: Write or patch configuration files and notify handlers
 # if necessary.
@@ -37,6 +38,7 @@
 - import_tasks: configure-haproxy.yml # Depends on configure-nginx.yml
 - import_tasks: configure-freeswitch.yml
 - import_tasks: configure-coturn.yml
+- import_tasks: configure-livekit.yml
 
 # Finalizing phase: Tasks that require a fully configured and running BBB server.
 # Handlers are flushed before entering this phase.
